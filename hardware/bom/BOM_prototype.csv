@@ -1,0 +1,18 @@
+Item,Qty,Approx PKR (Lahore retail Nov 2026),Note
+ESP32-S3 dev board (hub prototype),1,1500,
+ESP32-C3 SuperMini (node prototype),2,1000,
+A7670 4G board,1,5500,estimate
+KY-008 laser modules,4,400,prototype emitters; product uses 940 nm IR LED
+Phototransistors PT334-6C + tubes,4,300,
+Corner-cube retroreflectors 70-80 mm,4,600,
+Buck converter modules,4,1200,
+Passives MOSFETs TVS perfboard,lot,1500,
+12 V 7 Ah SLA battery,1,3800,
+19 V 3.42 A adapter,1,2000,estimate
+12 V outdoor siren,1,2000,estimate
+Reed contacts,2,600,
+Cable (25 m 4-core + 40 m 2-core),1,2500,
+Waterproof 4-pin connectors (pairs),6,1200,
+IP65 enclosures,3,2000,
+Brackets and bolts,8,1000,
+TOTAL full prototype,,27000,±20 %
