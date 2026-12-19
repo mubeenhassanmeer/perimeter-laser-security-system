@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "PerimeterNode_revA")(type "KiCad")(uri "${KIPRJMOD}/PerimeterNode_revA.kicad_sym")(options "")(descr "Perimeter node rev A parts"))
+)

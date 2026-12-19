@@ -1,0 +1,67 @@
+{
+  "assumptions": {
+    "laser_power_mW": 5.0,
+    "laser_divergence_mrad_full": 1.5,
+    "led_intensity_mW_per_sr_at_100mA": 40.0,
+    "led_half_angle_deg": 10.0,
+    "led_collimator_dia_mm": 40.0,
+    "led_collimator_focal_mm": 60.0,
+    "retro_diameter_mm": 75.0,
+    "retro_efficiency": 0.5,
+    "retro_return_half_angle_mrad": 2.0,
+    "receiver_aperture_area_mm2": 7.0,
+    "pt334_Ic_mA_at_1mW_cm2_VERIFY": 0.5,
+    "pull_up_ohm": 4700.0,
+    "vcc": 5.0,
+    "adc_bits": 10,
+    "chip_rate_hz": 1000,
+    "adc_samples_per_chip": 8,
+    "adc_noise_lsb_rms": 1.0,
+    "flicker_100hz_mV": 15.0,
+    "sun_offset_mV": 0.0
+  },
+  "detector_swing": {
+    "laser": {
+      "5": {
+        "swing_mV": 82.884,
+        "irradiance_W_m2": 0.352697934829685
+      },
+      "10": {
+        "swing_mV": 56.562,
+        "irradiance_W_m2": 0.24068800467583423
+      },
+      "20": {
+        "swing_mV": 31.135,
+        "irradiance_W_m2": 0.13249110767275366
+      },
+      "40": {
+        "swing_mV": 13.545,
+        "irradiance_W_m2": 0.05763872995632245
+      }
+    },
+    "led": {
+      "5": {
+        "swing_mV": 1.712,
+        "irradiance_W_m2": 0.007283186205911052
+      },
+      "10": {
+        "swing_mV": 0.319,
+        "irradiance_W_m2": 0.0013589750864256543
+      },
+      "20": {
+        "swing_mV": 0.046,
+        "irradiance_W_m2": 0.00019588737212089506
+      },
+      "40": {
+        "swing_mV": 0.005,
+        "irradiance_W_m2": 2.1812879933471503e-05
+      }
+    }
+  },
+  "laser_20m_swing_mV": 31.14,
+  "window_stat_false_alarm_rate_per_window": 0.050769038389396025,
+  "window_stat_miss_rate_per_window": 0.001550581468050519,
+  "intrusion_alarm_latency_ms_from_block": 8,
+  "max_range_laser_m": 30,
+  "max_range_led_collimated_m": 1
+}

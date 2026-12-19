@@ -1,0 +1,9 @@
+﻿schematic written: E:\Mubeen Data\ES\GitHub\perimeter-laser-security-system\hardware\node_revA\PerimeterNode_revA.kicad_sch 48 parts
+
+route.log:36:tracks 191 vias 71 failed []  total 19s
+violations: Counter()
+unconnected: 0  parity: 0
+ERC violations: 0
+done: PerimeterNode_revA
+
+
