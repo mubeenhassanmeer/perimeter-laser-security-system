@@ -1,0 +1,10 @@
+﻿written
+schematic written: E:\Mubeen Data\ES\GitHub\perimeter-laser-security-system\hardware\hub_revA\PerimeterHub_revA.kicad_sch 60 parts
+
+route.log:43:tracks 261 vias 136 failed []  total 155s
+violations: Counter()
+unconnected: 0  parity: 0
+ERC violations: 0
+done: PerimeterHub_revA
+
+

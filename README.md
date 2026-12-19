@@ -78,3 +78,14 @@ Details: [docs/PROJECT_PLAN.md](docs/PROJECT_PLAN.md)
 
 ---
 *Part of [Muhammad Mubeen Hassan's](https://github.com/mubeenhassanmeer) robotics portfolio.*
+
+## Hardware progress (2026-12-19)
+| Item | Status |
+|---|---|
+| Beam node PCB rev A | routed, DRC 0 / ERC 0 - [hardware/node_revA](hardware/node_revA) |
+| Hub PCB rev A | routed, DRC 0 / ERC 0 - [hardware/hub_revA](hardware/hub_revA) |
+| Simulation | link budget, coded detection, hub power budget - [simulation](simulation) |
+| CAD | hub and node enclosure, assemblies with the PCBs - [cad](cad) |
+| Not done | cable glands and gasket in the CAD, post-head optics bracket, firmware, any prototype measurement (several parts are marked VERIFY) |
+
+![beam detection](docs/video/beam_detection.gif)

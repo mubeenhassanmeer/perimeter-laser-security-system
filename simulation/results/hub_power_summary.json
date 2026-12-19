@@ -1,0 +1,50 @@
+{
+  "assumptions": {
+    "batt_Ah": 7.0,
+    "batt_usable": 0.8,
+    "v_bus": 13.7,
+    "eff_5v": 0.82,
+    "eff_charger": 0.85,
+    "esp32_avg_A": 0.18,
+    "modem_idle_A": 0.03,
+    "modem_peak_A": 2.0,
+    "modem_alert_s": 120,
+    "node_5v_A": 0.045,
+    "node_eff": 0.85,
+    "siren_A": 1.0,
+    "adapter_V": 19.0,
+    "adapter_A": 3.42
+  },
+  "runtime": [
+    {
+      "nodes": 2,
+      "standby_bus_A": 0.132,
+      "runtime_h": 42.4
+    },
+    {
+      "nodes": 4,
+      "standby_bus_A": 0.171,
+      "runtime_h": 32.8
+    },
+    {
+      "nodes": 8,
+      "standby_bus_A": 0.248,
+      "runtime_h": 22.6
+    },
+    {
+      "nodes": 12,
+      "standby_bus_A": 0.325,
+      "runtime_h": 17.2
+    },
+    {
+      "nodes": 16,
+      "standby_bus_A": 0.403,
+      "runtime_h": 13.9
+    }
+  ],
+  "peak_modem_bus_A": 0.97,
+  "alarm_bus_A_8nodes": 2.12,
+  "max_charge_A_adapter_limited": 3.0,
+  "lm2596_5v_limit_A": 3.0,
+  "port_ptc_hold_A": 2.0
+}
